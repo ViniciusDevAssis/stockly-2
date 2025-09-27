@@ -9,6 +9,7 @@ API desenvolvida para fins educativos, utilizando **Spring Boot 3**, com foco em
 * Spring Data JPA
 * Lombok
 * H2 Database (ou outra configurada)
+* MySQL
 * Maven
 
 ## 📖 Descrição
